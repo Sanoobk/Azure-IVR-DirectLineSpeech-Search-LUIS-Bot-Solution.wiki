@@ -1,0 +1,15 @@
+## References
+
+ - [Solution Design Concept](https://azure.microsoft.com/en-in/solutions/architecture/interactive-voice-response-bot/?cdn=disable)
+ - [Bot Builder Samples](https://github.com/microsoft/BotBuilder-Samples)
+ - [Create Bot Web App in Azure](https://docs.microsoft.com/en-gb/azure/bot-service/abs-quickstart?view=azure-bot-service-4.0)
+ - [Store conversation session state in Cosmos DB](https://docs.microsoft.com/en-us/azure/bot-service/bot-builder-howto-v4-storage?view=azure-bot-service-4.0&tabs=csharp)
+ - [Bot Framework Emulator](https://github.com/microsoft/BotFramework-Emulator/releases/tag/v4.5.1)
+ - [Create and configure Azure Search service](https://docs.microsoft.com/en-us/azure/search/search-create-service-portal)
+ - [Create and configure LUIS](https://docs.microsoft.com/en-gb/azure/cognitive-services/luis/luis-get-started-create-app)
+ - [Index Azure SQL DB with Azure Search service Indexers](https://docs.microsoft.com/en-us/azure/search/search-create-service-portal)
+ -  [Choose a Bot Template](https://marketplace.visualstudio.com/items?itemName=BotBuilder.botbuilderv4)
+ - [LUIS - Azure Search Integration](https://azure.microsoft.com/en-us/resources/videos/learnai-creating-intelligent-applications-part1-2-azure-search-and-luis-part3/)
+ - [Lucene Query Examples](https://docs.microsoft.com/en-us/azure/search/search-query-lucene-examples)
+ - [Direct Line Speech Client](https://github.com/Azure-Samples/Cognitive-Services-Direct-Line-Speech-Client)
+ - Bot Builder Dialogs Architecture - Link [1](https://github.com/microsoft/botbuilder-dotnet/tree/master/libraries/Microsoft.Bot.Builder.Dialogs), [2](https://github.com/Microsoft/BotBuilder-Samples/tree/v3-sdk-samples/CSharp/demo-Search/RealEstateBot), [3](https://docs.microsoft.com/en-us/azure/bot-service/bot-builder-dialog-manage-conversation-flow?view=azure-bot-service-4.0&tabs=csharp)
